@@ -1,0 +1,7 @@
+{
+  "name": "Classe Gialla",
+  "description": "Un'applicazione educativa per bambini di otto anni, focalizzata sull'apprendimento dell'italiano e della matematica attraverso giochi interattivi.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

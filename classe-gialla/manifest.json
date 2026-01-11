@@ -1,0 +1,19 @@
+
+{
+  "name": "Classe Gialla",
+  "short_name": "ClasseGialla",
+  "description": "App educativa per i piccoli campioni di 8 anni",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fefce8",
+  "theme_color": "#facc15",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3429/3429149.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
